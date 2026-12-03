@@ -1,0 +1,4 @@
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Host=localhost;Port=5432;Database=SalaDeReunioes;Username=postgres;Password=SUA_SENHA"
+
+
+C:\Program Files\PostgreSQL\18\data\postgresql.conf
